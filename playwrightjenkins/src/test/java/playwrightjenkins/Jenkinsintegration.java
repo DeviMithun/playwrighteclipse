@@ -30,11 +30,11 @@ public class Jenkinsintegration {
 
 		System.out.println("Title is "+ title );
 
-		//page.close();
+		page.close();
 
-		//browser.close();
+		browser.close();
 
-		//pw.close();
+		pw.close();
 
 		}
 	}
